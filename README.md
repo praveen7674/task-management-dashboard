@@ -68,7 +68,7 @@ task-management-dashboard/
 ## 1) Clone and enter project
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/praveen7674/task-management-dashboard.git
 cd task-management-dashboard
 ```
 
@@ -140,10 +140,3 @@ npm run dev
   - data / errors
 - Correct status codes used (`200`, `201`, `400`, `401`, `404`, `409`, `500`)
 - Backend performs schema validation and auth checks
-
-## Production Notes
-
-- Keep `JWT_SECRET` strong and rotated in real deployments.
-- Prefer HTTPS and secure cookie/token transport in production.
-- Add rate limiting and request logging before release.
-- Add tests (unit + integration + e2e) for CI hardening.
